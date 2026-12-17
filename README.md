@@ -2,6 +2,8 @@
 A Python framework for simulating and analyzing electricity intraday trading strategies, developed for academic research on market dynamics and trading algorithm performance.
 It's designed to be simple and extensible - no need for detailed order book data or complex market models to get started.
 
+**Paper:** [A Lightweight and Modular Simulation Framework for Prototyping and Evaluating Electricity Trading Strategies Under Different Market-Clearing Mechanisms](https://doi.org/10.1145/3777518.3777537), T. Singh and E. Okoyomon, ACM SIGEnergy Energy Informatics Review 5(3), 2025 (14th DACH+ Conference on Energy Informatics).
+
 ## Overview
 
 This framework enables researchers and practitioners to:
